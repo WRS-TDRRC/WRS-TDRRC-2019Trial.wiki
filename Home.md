@@ -5,14 +5,28 @@ ___Welcome to the World Robot Summit(Competition) Tunnel Disaster Response and R
 ![TS1 field overview image](wiki/img/TS1-WholeView.png)  
 
 ## Python Script  
-    $ ~/choreonoid/build/choreonoid ~/choreonoid/ext/WRS2019/script/TS1-DualArm7A.py  
+    $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2019/script/TS1-DoubleArmV7A.py  
 
 # TS2  
 ## Field Image  
 ![TS2 field overview image](wiki/img/TS2-WholeView.png)  
 
 ## Python Script  
-    $ ~/choreonoid/build/choreonoid ~/choreonoid/ext/WRS2019/script/TS2-DualArm7A.py  
+    $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2019/script/TS2-DoubleArmV7A.py  
 
- 
+# TS3  
+## Field Image  
+![TS2 field overview image](wiki/img/TS3-WholeView.png)  
 
+## Python Script  
+    $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2019/script/TS3-DoubleArmV7A.py  
+
+
+# TS4  
+## Field Image  
+![TS4 field overview image](wiki/img/TS4-WholeView.png)  
+
+## Python Script  
+    $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2019/script/TS4-DoubleArmV7A.py  
+
+Edited: 17th Dec. 2019
